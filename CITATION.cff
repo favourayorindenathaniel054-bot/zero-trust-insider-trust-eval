@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the accompanying article."
+title: "Does Accumulated Trust Improve Insider Threat Response in Zero Trust Networks? Code and results"
+authors:
+  - family-names: Siddique
+    given-names: Md Tarake
+    orcid: "https://orcid.org/0009-0006-6689-2138"
+  - family-names: Rubel
+    given-names: Md. Tauhid Hossain
+    orcid: "https://orcid.org/0009-0004-7709-7039"
+  - family-names: Ali
+    given-names: Shekh Tareq
+    orcid: "https://orcid.org/0009-0009-4075-9218"
+license: MIT
