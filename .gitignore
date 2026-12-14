@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.venv/
+data/
+toy/
+toyout/
+results_*/
+*.pkl
